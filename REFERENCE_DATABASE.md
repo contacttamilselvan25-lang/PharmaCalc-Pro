@@ -1,0 +1,47 @@
+# REFERENCE_DATABASE.md — PharmaCalc Pro
+
+**Purpose:** Traceable registry of official regulatory standards, pharmacopoeias, curricula, and authoritative pharmaceutical textbooks.  
+**Policy:** No fabricated DOIs, ISBNs, or uninspected text claims. Official standards are clearly separated from educational references.
+
+---
+
+## Part A — Official Regulatory Standards, Syllabi & Pharmacopoeias
+
+| Ref ID | Title | Organization / Authority | Edition / Version | Official Portal / URL | Scope in PharmaCalc Pro | Verification Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `REF-PCI-2014` | Bachelor of Pharmacy (B.Pharm) Course Regulations 2014 (CBCS Scheme & Syllabus) | Pharmacy Council of India (PCI) | 2014 (implemented 2016–17) | https://pci.gov.in | 8-semester B.Pharm subject structure & calculation scope | Official portal verified via web search; individual PDF pages not locally bundled |
+| `REF-PCI-NEP2020` | Syllabus Bachelor of Pharmacy (B.Pharm) as per NEP 2020 | Pharmacy Council of India (PCI) | 2026 Rollout | https://pci.gov.in | Outcome-based curriculum, electives, biostatistics & research methodology | Official portal verified via web search |
+| `REF-TNMGRMU` | B.Pharm Regulations & Syllabus | The Tamil Nadu Dr. M.G.R. Medical University | CBCS / PCI-aligned | https://www.tnmgrmu.ac.in | Regional Indian university B.Pharm syllabus alignment | Official portal verified via web search |
+| `REF-IP` | Indian Pharmacopoeia (IP) | Indian Pharmacopoeia Commission (IPC), Ministry of Health & Family Welfare, Govt. of India | IP 2022 (9th Ed.) / IP 2026 (10th Ed.) | https://iponline.ipc.gov.in | Assay limits, dissolution tolerances, weight variation, friability, disintegration, content uniformity, microbial limits | Official IPC portal & edition numbers verified; full monograph texts require licensed access |
+| `REF-USP` | United States Pharmacopeia – National Formulary (USP–NF) | U.S. Pharmacopeial Convention | Current Official Compendium | https://www.uspnf.com | General chapters (e.g., `<711>` Dissolution, `<905>` Uniformity of Dosage Units, `<1174>` Powder Flow, `<1225>` Validation) | Official portal verified; full chapter text requires subscription |
+| `REF-BP` | British Pharmacopoeia (BP) | Medicines and Healthcare products Regulatory Agency (MHRA), UK | Current Official Edition | https://www.pharmacopoeia.com | Assay tolerances, disintegration, dissolution, UV/HPLC compendial standards | Official portal verified; full monograph text requires subscription |
+| `REF-ICH-Q2` | ICH Q2(R2) Validation of Analytical Procedures | International Council for Harmonisation (ICH) | Step 4 / Finalized Guideline (Q2(R2)) | https://www.ich.org/page/quality-guidelines | Linearity, LOD, LOQ, accuracy (% recovery), precision (% RSD), specificity, range | Official ICH portal verified |
+| `REF-ICH-Q1A` | ICH Q1A(R2) Stability Testing of New Drug Substances and Products | International Council for Harmonisation (ICH) | Q1A(R2) | https://www.ich.org/page/quality-guidelines | Shelf-life estimation, Arrhenius kinetics, accelerated stability conditions | Official ICH portal verified |
+| `REF-WHO-GMP` | WHO Good Manufacturing Practices & Quality Assurance Norms | World Health Organization (WHO) | Technical Report Series (TRS) | https://www.who.int/teams/health-products-policy-and-standards/standards-and-specifications/norms-and-standards-for-pharmaceuticals | GMP validation, QC laboratory calculations, stability & bioequivalence frameworks | Official WHO portal verified |
+
+---
+
+## Part B — Authoritative Educational Textbooks (Verified Bibliographic Metadata)
+
+| Ref ID | Title | Authors / Editors | Edition & Year | Publisher | Verified ISBN-13 | Primary Calculation Domains | Verification Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `REF-ANSEL` | *Stoklosa and Ansel's Pharmaceutical Calculations* | Shelly J. Stockton (orig. Howard C. Ansel & Mitchell J. Stoklosa) | 16th Ed. (2021) / 17th Ed. (2026) | Lippincott Williams & Wilkins (Wolters Kluwer) | `978-1975129316` (16th Print); `978-1975242756` (17th Digital) | Ratio/proportion, percentage strength, alligation, allegation, mEq, mOsm, isotonicity, pediatric/BSA dosing, IV flow rates, dilution, proof strength | Publisher metadata & ISBNs verified |
+| `REF-MARTIN` | *Martin's Physical Pharmacy and Pharmaceutical Sciences* | Patrick J. Sinko (Ed.) | 8th Ed. (2023) | Lippincott Williams & Wilkins (Wolters Kluwer) | `978-1975174859` (Print); `978-9395736725` (South Asia) | Solubility, pH & Henderson-Hasselbalch, buffer capacity, colligative properties, isotonicity, rheology, surface tension, HLB, micromeritics, chemical kinetics, diffusion | Publisher metadata & ISBNs verified |
+| `REF-AULTON` | *Aulton's Pharmaceutics: The Design and Manufacture of Medicines* | Kevin M.G. Taylor, Michael E. Aulton | 6th Ed. (2022) / 7th Ed. (2026) | Elsevier | `978-0702081552` (6th PB); `978-0443287824` (7th Print) | Powder flow (Carr's index, Hausner ratio, angle of repose), compaction, dissolution, suspensions/emulsions, preformulation | Publisher metadata & ISBNs verified |
+| `REF-LACHMAN` | *Lachman/Lieberman's The Theory and Practice of Industrial Pharmacy* | Roop K. Khar, S.P. Vyas, Farhan J. Ahmad, Gaurav K. Jain | 4th Ed. | CBS Publishers & Distributors | `978-8123922898` (PB); `978-8123923062` (HC) | Tablet compression, friability, disintegration, granulation, drying, milling (Rittinger/Kick/Bond), mixing, coating, scale-up, sterilization ($F_0$, $D$, $Z$ values) | Publisher metadata & ISBNs verified |
+| `REF-SHARGEL` | *Applied Biopharmaceutics & Pharmacokinetics* | Murray P. Ducharme, Leon Shargel, Andrew B.C. Yu | 8th Ed. (2022) | McGraw Hill | `978-1260142990` (Print); `978-1260143003` (eText) | Compartment models (IV bolus, IV infusion, extravascular), $t_{1/2}$, $k_e$, $V_d$, $CL$, $AUC$, $C_{max}$, $t_{max}$, loading/maintenance dose, Wagner-Nelson, Loo-Riegelman, bioavailability, bioequivalence | Publisher metadata & ISBNs verified |
+| `REF-BECKETT` | *Practical Pharmaceutical Chemistry* (Parts I & II) | A.H. Beckett, J.B. Stenlake | 4th Ed. | CBS / Athlone Press | `978-8123905136` | Volumetric titrimetry, acid-base/redox/complexometric assays, UV-Vis Beer-Lambert, $E(1\%, 1\text{ cm})$, fluorimetry, potentiometry | Publisher metadata & ISBNs verified |
+| `REF-VOGEL` | *Vogel's Textbook of Quantitative Chemical Analysis* | J. Mendham, R.C. Denney, J.D. Barnes, M.J.K. Thomas | 6th Ed. | Pearson / Prentice Hall | `978-0582226289` | Gravimetry, titrimetric equivalence factors, Karl Fischer moisture, chromatography resolution/plate number/tailing, calibration regression | Publisher metadata & ISBNs verified |
+| `REF-BOLTON` | *Pharmaceutical Statistics: Practical and Clinical Applications* | Sanford Bolton, Charles Bon | 5th Ed. (2010) | Informa Healthcare / CRC Press (Routledge) | `978-1420074222` | Descriptive stats, confidence intervals, t-test, one-way ANOVA, chi-square, linear regression, bioequivalence 90% CI, factorial designs, sample size | Publisher metadata & ISBNs verified |
+| `REF-REMINGTON` | *Remington: The Science and Practice of Pharmacy* | Adeboye Adejare (Ed.) | 23rd Ed. | Elsevier | `978-0128200070` | General pharmacy, compounding, parenteral calculations, radiopharmacy, pharmaceutical engineering, clinical pharmacy | Publisher metadata & ISBNs verified |
+| `REF-TRIPATHI` | *Essentials of Medical Pharmacology* | K.D. Tripathi | 10th Ed. (latest) / 8th Ed. | Jaypee Brothers Medical Publishers | `978-8167999641` (10th); `978-9352708599` (8th) | Dose-response ($EC_{50}$, $E_{max}$), therapeutic index, $pA_2$ Schild analysis, bioassay calculations, creatinine clearance & renal dosing | Publisher metadata & ISBNs verified |
+| `REF-KOKATE` | *Pharmacognosy* | C.K. Kokate, A.P. Purohit, S.B. Gokhale | 60th Ed. (recent) | Nirali Prakashan | `978-8196396152` | Ash values (total, acid-insoluble, water-soluble), extractive values, moisture content (LOD), stomatal number/index, vein-islet number, palisade ratio, swelling index, foaming index, bitterness value | Publisher metadata & ISBNs verified |
+| `REF-HUGO` | *Hugo and Russell's Pharmaceutical Microbiology* | Brendan F. Gilmore, Stephen P. Denyer | 9th Ed. | Wiley-Blackwell | `978-1119434559` | CFU/mL dilution plating, generation time, growth rate constant, $D$-value, $Z$-value, $F_0$-value, MIC/MBC, Rideal-Walker phenol coefficient, microbiological assay of antibiotics, LAL endotoxin limit | Publisher metadata & ISBNs verified |
+
+---
+
+## Part C — Reference Linking & Compliance Rules
+
+1. **No Copyright Infringement:** PharmaCalc Pro stores concise equations, variable definitions, and legally public bibliographic citations/official links — never reproduced textbook chapters or unauthorized PDFs.
+2. **Educational Safety Disclaimer:** Clinical and dosing calculations (e.g., CrCl Cockcroft-Gault, pediatric BSA, vancomycin/aminoglycoside PK estimates, infusion rates) carry a clear badge: *"Educational verification tool — confirm clinically with a qualified pharmacist/physician and current official prescribing information."*
+3. **Unverified Limit Policy:** Compendial numerical acceptance limits (such as specific monograph % assay ranges) are treated as user-configurable or clearly labeled with the specific general-chapter standard (e.g., USP `<905>` or IP general tablet limits) rather than claiming drug-specific monograph values without inspection.
